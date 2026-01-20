@@ -1,0 +1,78 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0e0e0e;
+  color: #fff;
+}
+
+.daily-container {
+  max-width: 1100px;
+  margin: 50px auto;
+  text-align: center;
+}
+
+h1 {
+  color: #ff8c1a;
+}
+
+.subtitle {
+  color: #aaa;
+  margin-bottom: 30px;
+}
+
+.rewards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 20px;
+}
+
+.reward {
+  background: #1a1a1a;
+  border: 2px solid #2a2a2a;
+  border-radius: 10px;
+  padding: 15px;
+  position: relative;
+}
+
+.reward.active {
+  border-color: #ff8c1a;
+  box-shadow: 0 0 15px rgba(255,140,26,.4);
+}
+
+.reward.locked {
+  opacity: 0.4;
+}
+
+.reward.claimed::after {
+  content: "✔";
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  color: #4caf50;
+  font-size: 20px;
+}
+
+.reward img {
+  width: 64px;
+  height: 64px;
+  margin-bottom: 10px;
+}
+
+.day {
+  font-weight: bold;
+  color: #ff8c1a;
+}
+
+.claim-btn {
+  margin-top: 30px;
+  padding: 15px 40px;
+  font-size: 16px;
+  background: #ff8c1a;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.claim-btn:hover {
+  background: #ffa033;
+}
